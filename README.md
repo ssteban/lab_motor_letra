@@ -21,7 +21,7 @@ Si utilizas este conjunto de datos en tu investigación, por favor, cita el trab
 El proyecto está organizado en varias carpetas y scripts, cada uno con un propósito específico.
 
 ```
-C:\Users\ssteb\Documents\proyects\motor-letra\
+C:\motor-letra\
 ├─── .gitignore             # Archivo para ignorar ficheros y carpetas en Git.
 ├─── build_dataset.py       # Script para construir el dataset procesado.
 ├─── extract_features.py    # Script para extraer características del dataset.
