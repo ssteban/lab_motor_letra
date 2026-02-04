@@ -1,0 +1,6 @@
+.venv
+data
+test_data
+__pycache__
+output
+modelo
